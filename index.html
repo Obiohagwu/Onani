@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>onani inc</title>
+  <meta name="description" content="onani inc — de-identified egocentric RGB-D task demonstrations for robotics VLA / imitation learning." />
+  <style>
+    :root { color-scheme: light dark; }
+    body{
+      margin:2rem auto;
+      padding:0 1rem;
+      max-width:760px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      line-height:1.55;
+      font-size:16px;
+    }
+    h1,h2{ font-size:1rem; margin:0 0 .5rem 0; font-weight:700; }
+    p{ margin:0 0 1rem 0; }
+    ul{ margin:0 0 1rem 1.2rem; padding:0; }
+    li{ margin:.25rem 0; }
+    hr{ border:0; border-top:1px solid currentColor; opacity:.25; margin:1.25rem 0; }
+    a{ color:inherit; }
+    .muted{ opacity:.8; }
+    .block{ white-space:pre-wrap; }
+    .label{ font-weight:700; }
+    .small{ font-size:.95rem; }
+  </style>
+</head>
+<body>
+
+  <h1>onani inc</h1>
+  <p class="muted">
+    De-identified egocentric RGB-D task demonstrations for robotics VLA / imitation learning.
+  </p>
+  <p class="muted small">
+    We produce goal-conditioned human task episodes (ego RGB + depth) with clean clip boundaries,
+    success/fail labels, and a simple JSON schema—ready for pretraining, fine-tuning, and evaluation.
+  </p>
+
+  <hr />
+
+  <h2>What’s in v0.1 (Pilot Pack)</h2>
+  <ul>
+    <li>~30–35 usable hours (from a 1-month pilot sprint)</li>
+    <li>10 manipulation tasks across 2 environments: kitchen_v1 + workbench_v1</li>
+    <li>Short episodes (2–4 minutes), high signal density (no dead-time)</li>
+    <li>De-identified (no audio; incidental faces handled; metadata stripped)</li>
+    <li>Per-episode JSON: task, instruction text, success/fail, objects, timestamps</li>
+    <li>Camera calibration file included (intrinsics; depth alignment details)</li>
+  </ul>
+
+  <h2>Tasks included</h2>
+  <p class="small">
+    Pick/place, place-near, open/close drawer, pour, wipe, pick-from-clutter, container in/out,
+    slot insertion, screw/unscrew, attribute sorting.
+  </p>
+
+  <h2>Why RGB-D</h2>
+  <p class="small">
+    Depth improves contact-heavy skills (insertion, clutter retrieval, pouring) and makes the data more robot-like.
+  </p>
+
+  <h2>Sample</h2>
+  <p class="small">
+    <span class="label">Download:</span>
+    <a href="REPLACE_WITH_SAMPLE_LINK" rel="noopener">45-minute sample pack</a>
+    <span class="muted">(email-gated)</span>
+    with schema + docs.
+  </p>
+
+  <h2>Licensing</h2>
+  <ul>
+    <li>Non-exclusive research license (academic)</li>
+    <li>Commercial license (industry)</li>
+    <li>Custom task sprint available (record your task list)</li>
+  </ul>
+
+  <hr />
+
+  <h2>Contact</h2>
+  <p class="block">
+Email: <a href="mailto:mongoobi@onani-inc.com">mongoobi@onani-inc.com</a>
+Calendar: <a href="REPLACE_WITH_CALENDAR_LINK" rel="noopener">REPLACE_WITH_CALENDAR_LINK</a>
+Location: New York, NY
+Hours: REPLACE_WITH_YOUR_HOURS
+  </p>
+
+</body>
+</html>
